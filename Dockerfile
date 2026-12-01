@@ -21,7 +21,7 @@ RUN dpkg -i packages-microsoft-prod.deb
 RUN apt-get update
 # Install PowerShell
 # Pinning to the latest PowerShell 7.6 LTS patch
-RUN apt-get install -y powershell=7.6.5-1.deb
+RUN apt-get install -y powershell=7.6.10-1.deb
 # Cleanup
 RUN rm packages-microsoft-prod.deb
 
